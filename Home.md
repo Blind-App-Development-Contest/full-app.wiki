@@ -100,9 +100,9 @@ const page = () => {}
 
 `develop` : 개발용
 
-feat/이슈번호-기능 `feat/22-login`
+feature/이슈번호-기능 `feature/22-login`
 
-`git push origin feat/22-login` 푸쉬 후 github 페이지에서 develop으로 PR, merge 하기
+`git push origin feature/22-login` 푸쉬 후 github 페이지에서 develop으로 PR, merge 하기
 
 
 
