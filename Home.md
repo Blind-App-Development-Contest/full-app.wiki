@@ -98,7 +98,7 @@ const page = () => {}
 ### ᛘ 브랜치 컨벤션
 `main` : 배포용 
 
-`develop` : 개발용
+`dev` : 개발용
 
 feat/이슈번호-기능 `feat/22-login`
 
